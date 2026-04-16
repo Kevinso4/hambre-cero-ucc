@@ -1,0 +1,20 @@
+{
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, app.json",
+    "App.js": "index.js"
+  },
+  "explorer.sortOrder": "foldersNestsFiles",
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.editor.enablePreview": false,
+  "editor.minimap.enabled": false,
+  "files.exclude": {
+    "node_modules": true,
+    "android": true,
+    ".expo": true,
+    ".git": true
+  },
+  "explorer.compactFolders": false
+}

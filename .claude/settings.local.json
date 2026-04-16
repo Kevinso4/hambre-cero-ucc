@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf \"c:/LABORATORIO/hambre cero/hambre-cero/android/app/build\")",
+      "Bash(npx expo:*)"
+    ]
+  }
+}
